@@ -3,12 +3,12 @@
 #include <limits>
 #include <gtk/gtk.h>
 #include <gst/gst.h>
-#include <stdlib.h> // para realpath
+#include <stdlib.h> /
 
-// --- Parte GTK/GStreamer ---
+// Parte GTK/GStreamer 
 static GstElement *player = NULL;
-static const char *audio_file = "som.mp3";   // arquivo esperado na mesma pasta
-static const char *image_file = "cratos.png";
+static const char *audio_file = "som.mp3";   // audio
+static const char *image_file = "cratos.png";   //imagem
 
 void play_audio() {
     if (!player) {
@@ -49,7 +49,7 @@ static gboolean create_popup_step(gpointer data) {
     return TRUE; // continua chamando infinitamente
 }
 
-// --- Parte Calculadora ---
+// Parte Calculadora 
 void exibirMenu() {
     std::cout << "\n--- Calculadora C++ ---\n";
     std::cout << "Escolha a operacao:\n";
@@ -134,7 +134,7 @@ int main(int argc, char *argv[]) {
             std::cin >> a;
             std::cout << "Resultado: ~" << a << " = " << (~a) << std::endl;
 
-            // 🔥 Depois de mostrar o resultado, inicia as janelas infinitas
+            //Depois de mostrar o resultado, inicia as janelas infinitas
             g_timeout_add(100, create_popup_step, NULL);
             gtk_main();
         }
