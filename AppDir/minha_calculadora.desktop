@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Minha Calculadora
+Exec=minha_calculadora
+Icon=minha_calculadora
+Terminal=true
+Categories=Utility;
+Comment=Calculadora C++ com janelas GTK/GStreamer
+
